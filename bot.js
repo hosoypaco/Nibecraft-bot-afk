@@ -1,8 +1,4 @@
-onst mineflayer = require('mineflayer');
-
-function createBot() {
-    const bot = mineflayer.createBot({
-        host: 'onst mineflayer = require('mineflayer');
+const mineflayer = require('mineflayer');
 
 function createBot() {
     const bot = mineflayer.createBot({
